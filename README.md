@@ -1,74 +1,135 @@
-# 👋 Hi, I'm Roberto Abad
+# Hi, I'm Roberto Abad 👋
 
-💻 **Senior Software Engineer**  
-📱 iOS Engineer (Swift, SwiftUI) | 🌐 Full-Stack Developer (.NET, C#)
+**Senior Software Engineer** specializing in **native iOS development** with over 7 years of experience building enterprise software, mobile applications, and backend services.
 
-I build **mobile and backend systems** with a focus on performance, clean architecture, and user experience.
+I enjoy designing clean architectures and creating native experiences that take advantage of Apple's frameworks to solve real-world problems.
 
-Previously worked on **enterprise banking applications** at Wells Fargo and have experience building scalable applications, APIs, and mobile interfaces.
-
-Recently I’ve been exploring **computer vision, gesture recognition, and interactive experiences on iOS**.
+Previously, I worked on enterprise banking applications at **Wells Fargo**, where I contributed to the migration of legacy WebViews into modern native iOS experiences.
 
 ---
 
-# 🚀 Tech Stack
+# 🚀 What I'm Working On
 
-### 📱 Mobile Development
-- Swift
-- SwiftUI
-- UIKit
-- Vision Framework
-- Core ML
-- iOS Architecture (MVVM)
+I'm currently focused on building modern native iOS applications using:
 
-### 🖥 Backend & APIs
-- .NET
-- C#
-- REST APIs
-- SQL Server
-- PostgreSQL
+- 📱 Swift & SwiftUI
+- 🗺️ CoreLocation & MapKit
+- ❤️ HealthKit
+- 💾 SwiftData
+- 🔔 UserNotifications
+- 👁️ Vision Framework
+- ⚡ Swift Concurrency
+- 🏛️ Clean Architecture
 
-### 🌐 Web Development
-- React
-- JavaScript
-- HTML5
-- CSS
-- Tailwind
-
-### 🐍 Other Technologies
-- Python
-- Git
-- CI/CD
-- Software Architecture
+I enjoy building applications that combine system frameworks with thoughtful architecture to create seamless user experiences.
 
 ---
 
 # ⭐ Featured Projects
 
-### ✋ Hand Tracking & Gesture Recognition
-Real-time gesture detection on iOS using Apple Vision.  
-Includes an interactive **Rock-Paper-Scissors game controlled by hand gestures**.
+## 🌊 WuFlow
+
+An automation-first habit tracker built with modern Apple frameworks.
+
+Instead of relying entirely on manual interaction, WuFlow integrates with CoreLocation, HealthKit and Interactive Notifications to automate habit tracking whenever possible.
+
+### Highlights
+
+- SwiftUI
+- SwiftData
+- CoreLocation Geofencing
+- HealthKit
+- Interactive Notifications
+- Repository Pattern
+- Dependency Injection
+- @ModelActor
+- Modern Swift Concurrency
+
+🔗 https://github.com/RobertoAbad505/WuFlow
+
+---
+
+## ✋ HackerKids
+
+Real-time hand tracking and gesture recognition using Apple's Vision Framework.
+
+Includes an interactive Rock-Paper-Scissors game controlled entirely by hand gestures.
+
+### Technologies
+
+- Vision Framework
+- SwiftUI
+- Camera APIs
+- Gesture Recognition
 
 🔗 https://github.com/RobertoAbad505/HackerKids
 
 ---
 
-### 📊 NYC Schools Explorer
-iOS app that consumes public APIs and displays structured school data using SwiftUI.
+## 📊 NYC Schools Explorer
+
+Native iOS application consuming NYC Open Data APIs.
+
+Demonstrates networking, asynchronous data loading and SwiftUI architecture.
 
 ---
 
-### 👾 Rick & Morty API App
-A Swift-based mobile app consuming REST APIs and demonstrating clean networking architecture.
+# 💼 Technical Skills
+
+### Mobile
+
+- Swift
+- SwiftUI
+- UIKit
+- Combine
+- SwiftData
+- CoreData
+
+### Apple Frameworks
+
+- CoreLocation
+- MapKit
+- HealthKit
+- Vision
+- UserNotifications
+- Core ML
+
+### Backend
+
+- C#
+- .NET
+- ASP.NET Core
+- REST APIs
+- SQL Server
+- PostgreSQL
+
+### Frontend
+
+- React
+- TypeScript
+- JavaScript
+- HTML
+- CSS
+- TailwindCSS
+
+### Engineering
+
+- Software Architecture
+- MVVM
+- Repository Pattern
+- Dependency Injection
+- Async/Await
+- Git
 
 ---
 
-# 🧠 Current Focus
+# 🌱 Currently Exploring
 
-- Advanced **iOS development with SwiftUI**
-- **Computer Vision experiments** using Apple Vision
-- Building **portfolio projects with strong architecture**
-- Exploring **interactive mobile experiences**
+- Advanced SwiftUI architecture
+- Background automation on iOS
+- Modern SwiftData patterns
+- Computer Vision
+- Spatial computing & visionOS
 
 ---
 
@@ -76,21 +137,24 @@ A Swift-based mobile app consuming REST APIs and demonstrating clean networking 
 
 I'm currently open to opportunities as:
 
-- **Senior iOS Engineer**
-- **Mobile Engineer**
-- **Senior Software Engineer (Mobile + Backend)**
+- Senior iOS Engineer
+- Mobile Software Engineer
+- Senior Software Engineer
 
-Open to **remote opportunities globally** or relocation for the right team.
+Remote, hybrid, or relocation opportunities are all welcome.
 
 ---
 
-# 🔗 Connect with Me
+# 📫 Let's Connect
 
-💼 LinkedIn  
+💼 **LinkedIn**
+
 https://www.linkedin.com/in/robertoabad95/
 
-🌐 Portfolio  
+🌐 **Portfolio**
+
 https://roberto-abad.web.app/
 
-💻 GitHub  
+💻 **GitHub**
+
 https://github.com/RobertoAbad505
