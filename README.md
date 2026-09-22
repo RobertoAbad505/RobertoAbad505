@@ -29,21 +29,26 @@ I enjoy building applications that combine system frameworks with thoughtful arc
 
 ## 🌊 WuFlow
 
-An automation-first habit tracker built with modern Apple frameworks.
+A native iOS behavior-tracking app built around a simple idea:
 
-Instead of relying entirely on manual interaction, WuFlow integrates with CoreLocation, HealthKit and Interactive Notifications to automate habit tracking whenever possible.
+> Observe behavior before trying to change it.
+
+WuFlow combines manual tracking with system-driven context from
+CoreLocation and HealthKit, allowing users to record progress,
+observations, incidents, and behavioral patterns with minimal friction.
 
 ### Highlights
 
-- SwiftUI
-- SwiftData
-- CoreLocation Geofencing
-- HealthKit
-- Interactive Notifications
-- Repository Pattern
-- Dependency Injection
-- @ModelActor
-- Modern Swift Concurrency
+- SwiftUI + SwiftData
+- CoreLocation geofencing & location-based automation
+- HealthKit integration
+- Live Activities & Dynamic Island
+- Structured observations and incident tracking
+- Deterministic behavioral insights
+- Behavioral calendar visualization
+- Repository Pattern & `@ModelActor`
+- Swift Concurrency
+- Unit-tested domain logic
 
 🔗 https://github.com/RobertoAbad505/WuFlow
 
