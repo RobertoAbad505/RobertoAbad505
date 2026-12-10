@@ -1,6 +1,6 @@
 # Hi, I'm Roberto Abad 👋
 
-**Senior Software Engineer** specializing in **native iOS development** with over 7 years of experience building enterprise software, mobile applications, and backend services.
+**Senior Software Engineer** specializing in **native iOS development** with over 9 years of experience building enterprise software, mobile applications, and backend services.
 
 I enjoy designing clean architectures and creating native experiences that take advantage of Apple's frameworks to solve real-world problems.
 
